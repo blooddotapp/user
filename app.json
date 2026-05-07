@@ -1,30 +1,31 @@
 {
   "expo": {
-    "name": "user",
-    "slug": "user",
+    "name": "Quick Blood With Blood DOT",
+    "slug": "blooddot-user",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./assets/images/blooddot-logo.png",
     "userInterfaceStyle": "light",
-    "newArchEnabled": true,
+    "backgroundColor": "#ffffff",
     "splash": {
-      "image": "./assets/splash-icon.png",
+      "image": "./assets/images/blooddot-splash-icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#b91c1c"
     },
     "ios": {
       "supportsTablet": true
     },
     "android": {
+      "usesCleartextTraffic": true,
       "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "foregroundImage": "./assets/images/blooddot-logo.png",
+        "backgroundColor": "#b91c1c"
       },
-      "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "bundler": "metro",
+      "favicon": "./assets/icons/favicon.png"
     }
   }
 }
